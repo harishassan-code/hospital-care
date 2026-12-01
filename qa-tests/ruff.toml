@@ -1,0 +1,3 @@
+# Same lint rules as the backend; `apps` (the backend) and `qa_support` count as this project's own code.
+extend = "../backend/pyproject.toml"
+src = ["../backend", "."]
